@@ -1,0 +1,50 @@
+# Secrets — never commit your API keys
+.env
+*.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Large data files (these are too big for GitHub; users should download them)
+data/RAW_recipes.csv
+data/recipes.index
+data/docs.pkl
+data/*.csv
+
+# Streamlit cache
+.streamlit/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / build artifacts
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
