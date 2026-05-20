@@ -149,7 +149,6 @@ nutribot/
 
 ## 📸 Screenshots
 
-> Screenshots go here — replace these placeholders with your actual screenshots from the `docs/` folder.
 
 **Welcome screen with example prompts**
 
